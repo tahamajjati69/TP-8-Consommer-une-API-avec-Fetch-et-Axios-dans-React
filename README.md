@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+# React – TP Consommer une API avec Fetch et Axios
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📖 Description
+Ce projet est une **application React** qui illustre deux manières de consommer une API externe :  
+- Avec la fonction native **fetch()**.  
+- Avec la bibliothèque **axios**.  
 
-## Available Scripts
+L’objectif est de comparer les approches et de comprendre la gestion des états de **chargement**, **erreur**, et **données** dans une application React.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📂 Structure du projet
+```
+TP-Consommer-API/
+├── src/
+│   ├── App.js
+│   ├── FetchData.js
+│   ├── AxiosData.js
+│   └── index.js
+└── public/
+```
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ⚙️ Fonctionnalités
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### FetchData
+- Utilisation de **fetch()** pour récupérer des articles depuis `https://jsonplaceholder.typicode.com/posts`.  
+- Gestion des états :
+  - **loading** : affichage d’un message de chargement.  
+  - **error** : affichage d’un message d’erreur en cas de problème réseau.  
+  - **posts** : affichage des 10 premiers articles sous forme de liste.  
+- Bouton permettant de **recharger les données**.  
 
-### `npm test`
+### AxiosData
+- Utilisation de **axios** pour récupérer des utilisateurs depuis `https://jsonplaceholder.typicode.com/users`.  
+- Gestion des états similaires à `FetchData`.  
+- Affichage des informations détaillées : **nom, email, ville**.  
+- Bouton permettant de **rafraîchir les données**.  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### App.js
+- Point d’entrée qui combine les deux composants (`FetchData` et `AxiosData`).  
+- Affiche un titre général et les deux sections de démonstration.  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🖥️ Exemple d’exécution
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+https://github.com/user-attachments/assets/7e8c5fdc-1e92-46ca-8376-0e6a8ef2c32a
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🧑‍💻 Auteur
+👤 **Majjati Mohaemd Taha**  
+⚛️ Développement React – TP Consommer une API  
+🎓 Instructor : **Mr. LACHGAR**  
+📅 24 Avril 2026
